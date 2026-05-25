@@ -1,0 +1,6 @@
+{
+  "name": "Squelch Walkie Talkie",
+  "description": "A rugged 2-way tactical radio for instant push-to-talk voice communication, featuring simulated operators, voice echoes, offline text-to-speech, and automatic static sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
